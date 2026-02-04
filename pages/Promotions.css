@@ -1,0 +1,47 @@
+.promo-page {
+  padding: 20px;
+}
+
+.promo-page h2 {
+  color: #e50914;
+  margin-bottom: 20px;
+}
+
+/* SAME card grid style */
+.movie-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.movie-card {
+  width: 200px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.movie-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.movie-card h3 {
+  margin: 8px 0 4px;
+}
+
+.movie-card p {
+  margin: 4px 0;
+}
+
+.offer {
+  display: block;
+  margin: 8px;
+  padding: 6px;
+  background: #ffcc00;
+  font-weight: bold;
+  border-radius: 6px;
+}

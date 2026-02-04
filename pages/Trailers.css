@@ -1,0 +1,36 @@
+.trailers-page {
+  padding: 20px;
+}
+
+.trailers-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: var(--primary); /* pink theme */
+}
+
+/* grid */
+.trailers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+/* card */
+.trailer-card {
+  background: var(--surface);
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.trailer-card iframe {
+  width: 100%;
+  height: 200px;
+  border-radius: 8px;
+  border: none;
+}
+
+.trailer-card h4 {
+  margin-top: 10px;
+  font-size: 15px;
+  color: var(--text-main);
+}

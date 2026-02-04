@@ -1,0 +1,58 @@
+.home {
+  width: 100%;
+}
+
+.section-title {
+  margin: 10px 20px 10px 20px;
+  font-size: 22px;
+  font-weight: bold;
+  color: rgba(180, 17, 5, 0.587);
+}
+/* Container for slider + arrows */
+.movie-slider-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+}
+
+/* Movie card row */
+.movie-grid {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto; /* horizontal scroll */
+  scroll-behavior: smooth;
+  padding: 10px 0;
+  flex-wrap: nowrap; /* single row */
+}
+
+.movie-grid::-webkit-scrollbar {
+  display: none; /* hide scrollbar */
+}
+
+/* Arrow buttons */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(180, 17, 5, 0.587);
+  color: white;
+  border: none;
+  font-size: 30px;
+  padding: 5px 12px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 50%;
+}
+
+.arrow.left {
+  left: 0;
+}
+
+.arrow.right {
+  right: 0;
+}
+
+.arrow:hover {
+  background: rgba(180, 17, 5, 0.587);
+}
